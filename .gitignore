@@ -1,0 +1,5 @@
+# automatic backups written by rby1_model_tool.py (apply / backup without -o)
+rby1_backup_*.urdf
+# scratch output of the guide's "backup -o my.urdf" example
+my.urdf
+__pycache__/
